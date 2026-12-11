@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Global & Security News Digest</title>
+    <title>Daily News Digest (EN / မြန်မာ)</title>
     <style>
         :root {
             --bg: #0f172a;
@@ -15,10 +15,10 @@
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Pyidaungsu", "Noto Sans Myanmar", sans-serif;
             background: var(--bg);
             color: var(--text);
-            line-height: 1.6;
+            line-height: 1.7;
             padding: 20px;
         }
         .container { max-width: 860px; margin: 0 auto; }
@@ -27,13 +27,32 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 12px;
             padding-bottom: 16px;
             margin-bottom: 20px;
             border-bottom: 1px solid var(--border);
         }
         header h1 { font-size: 1.5rem; color: var(--accent); }
+        .header-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
         .updated { font-size: 0.85rem; color: var(--muted); }
+        .lang-switch {
+            display: inline-flex;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 3px;
+        }
+        .lang-btn {
+            background: transparent;
+            color: var(--muted);
+            border: none;
+            padding: 4px 12px;
+            border-radius: 16px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .lang-btn.active { background: var(--accent); color: #0f172a; }
         .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
         .filter-btn {
             background: var(--card);
@@ -43,9 +62,7 @@
             border-radius: 20px;
             cursor: pointer;
             font-size: 0.85rem;
-            transition: all 0.15s ease;
         }
-        .filter-btn:hover { border-color: var(--accent); }
         .filter-btn.active { background: var(--accent); color: #0f172a; font-weight: 600; border-color: var(--accent); }
         .card {
             background: var(--card);
@@ -53,6 +70,7 @@
             border-radius: 12px;
             padding: 20px;
             margin-bottom: 16px;
+            overflow-wrap: break-word;
         }
         .meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
         .badge {
@@ -67,16 +85,33 @@
         h2 { font-size: 1.15rem; margin-bottom: 12px; }
         h2 a { color: var(--text); text-decoration: none; }
         h2 a:hover { color: var(--accent); }
-        .summary { font-size: 0.95rem; color: #cbd5e1; margin-bottom: 14px; }
-        .read-more { font-size: 0.85rem; color: var(--accent); text-decoration: none; font-weight: 500; }
-        .read-more:hover { text-decoration: underline; }
+        .summary { font-size: 0.95rem; color: #cbd5e1; margin-bottom: 16px; }
+        .card-footer { display: flex; justify-content: flex-start; }
+        .original-btn {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--accent);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .original-btn:hover { background: var(--accent); color: #0f172a; }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
             <h1>📰 Daily News Digest</h1>
-            <span class="updated">Last updated: 2026-12-11 12:06 PM (MMT)</span>
+            <div class="header-right">
+                <span class="updated">Updated: 2026-12-11 01:33 PM (MMT)</span>
+                <div class="lang-switch">
+                    <button id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+                    <button id="btn-my" class="lang-btn" onclick="setLang('my')">မြန်မာ</button>
+                </div>
+            </div>
         </header>
         <div class="filters">
             <button class="filter-btn active" onclick="filterNews('ALL', this)">All</button>
@@ -96,181 +131,325 @@
         <article class="card" data-category="Cybersecurity">
             <div class="meta">
                 <span class="badge">Cybersecurity</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZLVzBtVHpyMVhTdlVmdkswd2ozbTdiRzBDZEp0T2gwc2tkMkXSAbwBQVVfeXFMUDByTzZDQjVZQ1BSV0ZjNWtsQXg3TVJEVm1ZRnFFdkhxZE5aZEFQdmZEb1VSMy1QbTdtR09UVGJmcEtWYXNaRnZTVjVvS3dJVjc1RzVjd19ZTlA0VUFOQ2xOMDI2Rlc4LWNjdmRTNHRlaVJWc0FfNTVWYkhpbC05dmczSWlJNi14VHAyT3N0TXduSzlTQnV0c2NFbU9VZVZhMVV3dW5RZnJxNWdmOGphNVV6c19vcVpOOXFQaFE?oc=5" target="_blank" rel="noopener">Multiple state unemployment sites unavailable amid &#x27;cybersecurity incidents&#x27; - ABC News - Breaking News, Latest News and Videos</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZL...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZLVzBtVHpyMVhTdlVmdkswd2ozbTdiRzBDZEp0T2gwc2tkMkXSAbwBQVVfeXFMUDByTzZDQjVZQ1BSV0ZjNWtsQXg3TVJEVm1ZRnFFdkhxZE5aZEFQdmZEb1VSMy1QbTdtR09UVGJmcEtWYXNaRnZTVjVvS3dJVjc1RzVjd19ZTlA0VUFOQ2xOMDI2Rlc4LWNjdmRTNHRlaVJWc0FfNTVWYkhpbC05dmczSWlJNi14VHAyT3N0TXduSzlTQnV0c2NFbU9VZVZhMVV3dW5RZnJxNWdmOGphNVV6c19vcVpOOXFQaFE?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnFUQ24wN3BFWWxOVG5UTXpSZFpNRHhBY0kyU0E3S25HemVBTVRzWHoxb045OFFNM0J1Wk90bUZTTmk0WGZhbjFfWmZYOGlxVnJzMTIzVDhiaFpWcE42a25QaVMzYV92c0FsN2hWTFBjdHc5UE8zQ21TNlNnbkN2SnlzUnBRbWRCQkdWdzhaS3hpNEJzc2FPeml5X0VGYnBVM1R4M3Rn?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Government websites down amid cybersecurity incidents - NBC News</span>
+                    <span class="lang-my" style="display:none;">Government websites down amid cybersecurity incidents - NBC News</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Government websites down amid cybersecurity incidents NBC News</div>
+            <div class="summary lang-my" style="display:none;">Government websites down amid cybersecurity incidents NBC News</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnFUQ24wN3BFWWxOVG5UTXpSZFpNRHhBY0kyU0E3S25HemVBTVRzWHoxb045OFFNM0J1Wk90bUZTTmk0WGZhbjFfWmZYOGlxVnJzMTIzVDhiaFpWcE42a25QaVMzYV92c0FsN2hWTFBjdHc5UE8zQ21TNlNnbkN2SnlzUnBRbWRCQkdWdzhaS3hpNEJzc2FPeml5X0VGYnBVM1R4M3Rn?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Cybersecurity">
             <div class="meta">
                 <span class="badge">Cybersecurity</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOWThBS0hsX3J3NG5vMXRDeXNyQXdUOG1BNTVxb1RNR2lUckVyYkxJanBpWDNxRTZBeTJYTGJ0SnFveXBQVEMyWDlNa2pXMDJFa24zRkRTdTZRc1NCVXkyN2dmYXhGX0k2M0dpbm1fcWRpejFwMFpxT3h3Z2JHLV9JYzJkZHl0ODIzYndiWVFXY3BzdGpqXzliSDBFTQ?oc=5" target="_blank" rel="noopener">Planning for the holidays, and your next cybersecurity event - Cisco Talos Blog</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMimwFBVV95cUxOWThBS0hsX3J3NG5vMXRDeXNyQXdUOG1BNTVxb1RNR2lUckVyYkxJanBpWDNxRTZBeTJYTGJ0SnFveXBQVEMyWDlNa2pXMDJFa24zRkRTdTZRc1NCVXkyN2dmYXhGX0k2M0dpbm1fcWRpejFwMFpxT3h3Z2JHLV9JYzJkZHl0ODIzYndiWVFXY3BzdGpq...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOWThBS0hsX3J3NG5vMXRDeXNyQXdUOG1BNTVxb1RNR2lUckVyYkxJanBpWDNxRTZBeTJYTGJ0SnFveXBQVEMyWDlNa2pXMDJFa24zRkRTdTZRc1NCVXkyN2dmYXhGX0k2M0dpbm1fcWRpejFwMFpxT3h3Z2JHLV9JYzJkZHl0ODIzYndiWVFXY3BzdGpqXzliSDBFTQ?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3R5TG1DeVozcU5YSTE2TXZpdVhjTHZRcnJBa0tsYzFCTXhncXVDbEdGNEUwc09VcUZ0V0hVaWpxQmxxakR0bmdNUElkRklKZy1jNkFualA3N2hQb0ZuMDYwR2Z6VnNkc2I3YldMTG9jdDd6dXNVVkRvME5MTUxCU2JZMjNjNVNSVDdCcE1GSXRFbmZRUktDWkZwRUdlOUNKRTNhSVZKemsteW05SDFWSlhqdkcyY05LLTJwS3E5VGZDWHc?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks - WLUK</span>
+                    <span class="lang-my" style="display:none;">Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks - WLUK</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks WLUK</div>
+            <div class="summary lang-my" style="display:none;">Northeast Wisconsin cybersecurity professionals offer tips to protect against cyberattacks WLUK</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3R5TG1DeVozcU5YSTE2TXZpdVhjTHZRcnJBa0tsYzFCTXhncXVDbEdGNEUwc09VcUZ0V0hVaWpxQmxxakR0bmdNUElkRklKZy1jNkFualA3N2hQb0ZuMDYwR2Z6VnNkc2I3YldMTG9jdDd6dXNVVkRvME5MTUxCU2JZMjNjNVNSVDdCcE1GSXRFbmZRUktDWkZwRUdlOUNKRTNhSVZKemsteW05SDFWSlhqdkcyY05LLTJwS3E5VGZDWHc?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="AI">
             <div class="meta">
                 <span class="badge">AI</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5" target="_blank" rel="noopener">Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFB...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera</span>
+                    <span class="lang-my" style="display:none;">Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Anthropic says ‘catastrophic’ AI risks have grown since last assessment Al Jazeera</div>
+            <div class="summary lang-my" style="display:none;">Anthropic says ‘catastrophic’ AI risks have grown since last assessment Al Jazeera</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="AI">
             <div class="meta">
                 <span class="badge">AI</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRfQWwyR2N2WTVtcU9GQndteklhQTRBbFVaMmFnZER2WE4zcndLUXRTb21iRGREN3VlUXE0bXRUWmZORS1BVlBFOURuTllIODVRZUt5TFZXU3VaSUhhbWhqN3JDUmFPWGhtOEJCWWktU1VLMVlaWVpJaWpvTnhxYmdjcHg?oc=5" target="_blank" rel="noopener">Why We Will Not Publish AI Writing - The New Atlantis</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRfQWwyR2N2WTVtcU9GQndteklhQTRBbFVaMmFnZER2WE4zcndLUXRTb21iRGREN3VlUXE0bXRUWmZORS1BVlBFOURuTllIODVRZUt5TFZXU3VaSUhhbWhqN3JDUmFPWGhtOEJCWWktU1VLMVlaWVpJaWpvTnhxYmdjcHg?oc=5&quot; target=&quot;_blank...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRfQWwyR2N2WTVtcU9GQndteklhQTRBbFVaMmFnZER2WE4zcndLUXRTb21iRGREN3VlUXE0bXRUWmZORS1BVlBFOURuTllIODVRZUt5TFZXU3VaSUhhbWhqN3JDUmFPWGhtOEJCWWktU1VLMVlaWVpJaWpvTnhxYmdjcHg?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRfQWwyR2N2WTVtcU9GQndteklhQTRBbFVaMmFnZER2WE4zcndLUXRTb21iRGREN3VlUXE0bXRUWmZORS1BVlBFOURuTllIODVRZUt5TFZXU3VaSUhhbWhqN3JDUmFPWGhtOEJCWWktU1VLMVlaWVpJaWpvTnhxYmdjcHg?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Why We Will Not Publish AI Writing - The New Atlantis</span>
+                    <span class="lang-my" style="display:none;">Why We Will Not Publish AI Writing - The New Atlantis</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Why We Will Not Publish AI Writing The New Atlantis</div>
+            <div class="summary lang-my" style="display:none;">Why We Will Not Publish AI Writing The New Atlantis</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRfQWwyR2N2WTVtcU9GQndteklhQTRBbFVaMmFnZER2WE4zcndLUXRTb21iRGREN3VlUXE0bXRUWmZORS1BVlBFOURuTllIODVRZUt5TFZXU3VaSUhhbWhqN3JDUmFPWGhtOEJCWWktU1VLMVlaWVpJaWpvTnhxYmdjcHg?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Cyber Attack">
             <div class="meta">
                 <span class="badge">Cyber Attack</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFgyenF3WUtGYkVFYWNXNUZXS2h2SzFBV3VWVWdyU1BUNENGMzd0aFRMRFRnYlRZTzJUVzVLSjJDMkc0V3ZYaE1HYjN4bTcxWDJIc01JenpGNDlSd0VqNUc3WnpDenBSS0VxSG4wRnp6TlYzZEpPQjVoUFdaWDdJc1RMUTJHSmJ2SV90S21uYmpCeXBXNm8wd0xfbmUzNW1NMTNNWUhEZG0zMldHbU0wNjktcVNmLW0y?oc=5" target="_blank" rel="noopener">Exposed ransomware server reveals 238 compromised FortiGate firewalls - BleepingComputer</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFgyenF3WUtGYkVFYWNXNUZXS2h2SzFBV3VWVWdyU1BUNENGMzd0aFRMRFRnYlRZTzJUVzVLSjJDMkc0V3ZYaE1HYjN4bTcxWDJIc01JenpGNDlSd0VqNUc3WnpDenBSS0VxSG4wRnp6TlYzZEpPQjVoUFdaWDdJc1RMUTJHSmJ2SV90S21uYmpCeXBX...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFgyenF3WUtGYkVFYWNXNUZXS2h2SzFBV3VWVWdyU1BUNENGMzd0aFRMRFRnYlRZTzJUVzVLSjJDMkc0V3ZYaE1HYjN4bTcxWDJIc01JenpGNDlSd0VqNUc3WnpDenBSS0VxSG4wRnp6TlYzZEpPQjVoUFdaWDdJc1RMUTJHSmJ2SV90S21uYmpCeXBXNm8wd0xfbmUzNW1NMTNNWUhEZG0zMldHbU0wNjktcVNmLW0y?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUktKNGRVamh3TjRFc2FEeGw5eTFwcktSWWk3NHJXZTV6eFFYSGFOMENwM2F5ZjA2eGpFbnhhalIyVGFoRVpGYWZYRy1CUHB3VmVfTnlHMVB3NExmSXF6SDRzWG95MHRNbnBtY0dQVjctTkdianhMYVI3Zkc3YmRlUDZKRlc0cVhNU2lFdkpYNXMwVGdabVAwUEtQOWExWHNLR2kyLVZHLWFObkFJc3MtNHctV2NFWnE4R0pObnA2cy1jRnhVQlJyN1F0amx2WjR6MU9RMlBwTE9uekU?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks - Industrial Cyber</span>
+                    <span class="lang-my" style="display:none;">rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks - Industrial Cyber</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks Industrial Cyber</div>
+            <div class="summary lang-my" style="display:none;">rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks Industrial Cyber</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUktKNGRVamh3TjRFc2FEeGw5eTFwcktSWWk3NHJXZTV6eFFYSGFOMENwM2F5ZjA2eGpFbnhhalIyVGFoRVpGYWZYRy1CUHB3VmVfTnlHMVB3NExmSXF6SDRzWG95MHRNbnBtY0dQVjctTkdianhMYVI3Zkc3YmRlUDZKRlc0cVhNU2lFdkpYNXMwVGdabVAwUEtQOWExWHNLR2kyLVZHLWFObkFJc3MtNHctV2NFWnE4R0pObnA2cy1jRnhVQlJyN1F0amx2WjR6MU9RMlBwTE9uekU?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Cyber Attack">
             <div class="meta">
                 <span class="badge">Cyber Attack</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFyUmtmcXFXbGdFVzNFa3JZVGExWTVtREh2Y1djYXZ5RzNUaUwtSGdBNlM1dUNHOUhzbEV3bzExajZzOHFlNWNMcDBsOGRaNWs3TlJLUUcxX0czRHNMcm9JX1VyanFZNllsOXBjbmM0OE1iLTF6YzV4dEZIN0Q0OHJKbVl0R1duVE1TNHRsWC1pNEdESHAzeDlpMG9HNm01NUk0VE5SSC1lQmZiTkhhWEdwWkkyVmZrY3NCS093?oc=5" target="_blank" rel="noopener">Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit - The Guardian</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFyUmtmcXFXbGdFVzNFa3JZVGExWTVtREh2Y1djYXZ5RzNUaUwtSGdBNlM1dUNHOUhzbEV3bzExajZzOHFlNWNMcDBsOGRaNWs3TlJLUUcxX0czRHNMcm9JX1VyanFZNllsOXBjbmM0OE1iLTF6YzV4dEZIN0Q0OHJKbVl0R1duVE1TNHRsWC1pNEdE...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFyUmtmcXFXbGdFVzNFa3JZVGExWTVtREh2Y1djYXZ5RzNUaUwtSGdBNlM1dUNHOUhzbEV3bzExajZzOHFlNWNMcDBsOGRaNWs3TlJLUUcxX0czRHNMcm9JX1VyanFZNllsOXBjbmM0OE1iLTF6YzV4dEZIN0Q0OHJKbVl0R1duVE1TNHRsWC1pNEdESHAzeDlpMG9HNm01NUk0VE5SSC1lQmZiTkhhWEdwWkkyVmZrY3NCS093?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFgyenF3WUtGYkVFYWNXNUZXS2h2SzFBV3VWVWdyU1BUNENGMzd0aFRMRFRnYlRZTzJUVzVLSjJDMkc0V3ZYaE1HYjN4bTcxWDJIc01JenpGNDlSd0VqNUc3WnpDenBSS0VxSG4wRnp6TlYzZEpPQjVoUFdaWDdJc1RMUTJHSmJ2SV90S21uYmpCeXBXNm8wd0xfbmUzNW1NMTNNWUhEZG0zMldHbU0wNjktcVNmLW0y?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Exposed ransomware server reveals 238 compromised FortiGate firewalls - BleepingComputer</span>
+                    <span class="lang-my" style="display:none;">Exposed ransomware server reveals 238 compromised FortiGate firewalls - BleepingComputer</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Exposed ransomware server reveals 238 compromised FortiGate firewalls BleepingComputer</div>
+            <div class="summary lang-my" style="display:none;">Exposed ransomware server reveals 238 compromised FortiGate firewalls BleepingComputer</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFgyenF3WUtGYkVFYWNXNUZXS2h2SzFBV3VWVWdyU1BUNENGMzd0aFRMRFRnYlRZTzJUVzVLSjJDMkc0V3ZYaE1HYjN4bTcxWDJIc01JenpGNDlSd0VqNUc3WnpDenBSS0VxSG4wRnp6TlYzZEpPQjVoUFdaWDdJc1RMUTJHSmJ2SV90S21uYmpCeXBXNm8wd0xfbmUzNW1NMTNNWUhEZG0zMldHbU0wNjktcVNmLW0y?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Data Breach">
             <div class="meta">
                 <span class="badge">Data Breach</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaHNzNmtyTmNjeVBmNHcwTWR5cUpwblQ5WnB0QkJ4LS1tY21Yc2tvSVJ1dWpFTTdVclY0TW5NZmlFVC1UbFlXSEZYT25UaHVXR3pwRmdKWE5WNFlfU3F5ODk3LThHaFBvd283MGE3bFJVMGtsc3JGZkhHSGY2UHpfX2RGT3JQU3JicFhfZzNYTDc3bEZBdVltbVBBZFlZZ2RFWm5Ic01IaHpfTzRRb0NuME5abEVtMkpUMDN5dmJXUXRMVi1TWXh5RTh4MW9HUW9DVmJaQWUwYUpUSzRPenM4VU9fSVBaT1p4b3ExMDFkM3o4SjlmQXRfVA?oc=5" target="_blank" rel="noopener">News 5 Exclusive: Email to Huntington executives claims &#x27;Tier-1 data breach&#x27;; bank says it is investigating - News 5 Cleveland WEWS</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaHNzNmtyTmNjeVBmNHcwTWR5cUpwblQ5WnB0QkJ4LS1tY21Yc2tvSVJ1dWpFTTdVclY0TW5NZmlFVC1UbFlXSEZYT25UaHVXR3pwRmdKWE5WNFlfU3F5ODk3LThHaFBvd283MGE3bFJVMGtsc3JGZkhHSGY2UHpfX2RGT3JQU3JicFhfZzNYTDc3bEZB...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaHNzNmtyTmNjeVBmNHcwTWR5cUpwblQ5WnB0QkJ4LS1tY21Yc2tvSVJ1dWpFTTdVclY0TW5NZmlFVC1UbFlXSEZYT25UaHVXR3pwRmdKWE5WNFlfU3F5ODk3LThHaFBvd283MGE3bFJVMGtsc3JGZkhHSGY2UHpfX2RGT3JQU3JicFhfZzNYTDc3bEZBdVltbVBBZFlZZ2RFWm5Ic01IaHpfTzRRb0NuME5abEVtMkpUMDN5dmJXUXRMVi1TWXh5RTh4MW9HUW9DVmJaQWUwYUpUSzRPenM4VU9fSVBaT1p4b3ExMDFkM3o4SjlmQXRfVA?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQTFPSjlfXzBpWmFRYW42eS1uc1hrbUtMLVliSURHOW1ycEVGUVE2dXIxYmZqSFc3VHA2SHRkNlNfUkREVWVSbXIwVXlFaE8xUE8tNEdGbXRTUlU?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">UK investigates breach appearing to expose royals and ex-PMs&#x27; passports - BBC</span>
+                    <span class="lang-my" style="display:none;">UK investigates breach appearing to expose royals and ex-PMs&#x27; passports - BBC</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">UK investigates breach appearing to expose royals and ex-PMs&#x27; passports BBC</div>
+            <div class="summary lang-my" style="display:none;">UK investigates breach appearing to expose royals and ex-PMs&#x27; passports BBC</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQTFPSjlfXzBpWmFRYW42eS1uc1hrbUtMLVliSURHOW1ycEVGUVE2dXIxYmZqSFc3VHA2SHRkNlNfUkREVWVSbXIwVXlFaE8xUE8tNEdGbXRTUlU?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Data Breach">
             <div class="meta">
                 <span class="badge">Data Breach</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNQktuUDFxRlJJTG1vOFMtcS1ickswWFVqM2pKZi02djdCaDZObDBYcl9rcGNKdTN1S0preVp3NWoyQ1l4UFh4VmpuUmN6YnRRQmY0VFA4aGJ0THc2dDFVd1phamVsR0VPaWg3Y1oxVHc3Zjllek1aelV6d0NxYUZ1SWNHSHppVXFfS0p3VmE0Wkg?oc=5" target="_blank" rel="noopener">Meghan Markle and Prince Harry’s Passports Exposed in Apparent Data Breach - People.com</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMikAFBVV95cUxNQktuUDFxRlJJTG1vOFMtcS1ickswWFVqM2pKZi02djdCaDZObDBYcl9rcGNKdTN1S0preVp3NWoyQ1l4UFh4VmpuUmN6YnRRQmY0VFA4aGJ0THc2dDFVd1phamVsR0VPaWg3Y1oxVHc3Zjllek1aelV6d0NxYUZ1SWNHSHppVXFfS0p3VmE0Wkg?oc=5...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNQktuUDFxRlJJTG1vOFMtcS1ickswWFVqM2pKZi02djdCaDZObDBYcl9rcGNKdTN1S0preVp3NWoyQ1l4UFh4VmpuUmN6YnRRQmY0VFA4aGJ0THc2dDFVd1phamVsR0VPaWg3Y1oxVHc3Zjllek1aelV6d0NxYUZ1SWNHSHppVXFfS0p3VmE0Wkg?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaHNzNmtyTmNjeVBmNHcwTWR5cUpwblQ5WnB0QkJ4LS1tY21Yc2tvSVJ1dWpFTTdVclY0TW5NZmlFVC1UbFlXSEZYT25UaHVXR3pwRmdKWE5WNFlfU3F5ODk3LThHaFBvd283MGE3bFJVMGtsc3JGZkhHSGY2UHpfX2RGT3JQU3JicFhfZzNYTDc3bEZBdVltbVBBZFlZZ2RFWm5Ic01IaHpfTzRRb0NuME5abEVtMkpUMDN5dmJXUXRMVi1TWXh5RTh4MW9HUW9DVmJaQWUwYUpUSzRPenM4VU9fSVBaT1p4b3ExMDFkM3o4SjlmQXRfVA?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">News 5 Exclusive: Email to Huntington executives claims &#x27;Tier-1 data breach&#x27;; bank says it is investigating - News 5 Cleveland WEWS</span>
+                    <span class="lang-my" style="display:none;">News 5 Exclusive: Email to Huntington executives claims &#x27;Tier-1 data breach&#x27;; bank says it is investigating - News 5 Cleveland WEWS</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">News 5 Exclusive: Email to Huntington executives claims &#x27;Tier-1 data breach&#x27;; bank says it is investigating News 5 Cleveland WEWS</div>
+            <div class="summary lang-my" style="display:none;">News 5 Exclusive: Email to Huntington executives claims &#x27;Tier-1 data breach&#x27;; bank says it is investigating News 5 Cleveland WEWS</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaHNzNmtyTmNjeVBmNHcwTWR5cUpwblQ5WnB0QkJ4LS1tY21Yc2tvSVJ1dWpFTTdVclY0TW5NZmlFVC1UbFlXSEZYT25UaHVXR3pwRmdKWE5WNFlfU3F5ODk3LThHaFBvd283MGE3bFJVMGtsc3JGZkhHSGY2UHpfX2RGT3JQU3JicFhfZzNYTDc3bEZBdVltbVBBZFlZZ2RFWm5Ic01IaHpfTzRRb0NuME5abEVtMkpUMDN5dmJXUXRMVi1TWXh5RTh4MW9HUW9DVmJaQWUwYUpUSzRPenM4VU9fSVBaT1p4b3ExMDFkM3o4SjlmQXRfVA?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Crypto">
             <div class="meta">
                 <span class="badge">Crypto</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5" target="_blank" rel="noopener">Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpB...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins - CoinDesk</span>
+                    <span class="lang-my" style="display:none;">Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins - CoinDesk</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins CoinDesk</div>
+            <div class="summary lang-my" style="display:none;">Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins CoinDesk</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Crypto">
             <div class="meta">
                 <span class="badge">Crypto</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRRWENveDlGNWlhUlUtUDJR?oc=5" target="_blank" rel="noopener">JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold - Yahoo Finance</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRR...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRRWENveDlGNWlhUlUtUDJR?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com</span>
+                    <span class="lang-my" style="display:none;">Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Bitcoin forecast: quantum computing fears drag BTC to $50,000 www.stonex.com</div>
+            <div class="summary lang-my" style="display:none;">Bitcoin forecast: quantum computing fears drag BTC to $50,000 www.stonex.com</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="World Politics">
             <div class="meta">
                 <span class="badge">World Politics</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWc1aTVyN3NweE9OTXB0VEtoazZGbERHelNZMWI3Q09RNTBUMDc3MzJMa2J2MWQ1ODRwS2JTblNfQzVXbm5zTlRNWUxxaGRiMWdMclY1VzJBdGJTSnJGTFI3RkRFT3JFeFBIbTAtMEM0NjAtRkVTTUNZQ2tZREsxZktXSlNud1FBUGhHUF9JYW50VXE2ZHBjd0hPVkJIZjZKeTlTakpMRU5pc1QzUlNMc0dhQjE4SEJabzRZ?oc=5" target="_blank" rel="noopener">Thailand Politics - dailyrecordnews.com</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWc1aTVyN3NweE9OTXB0VEtoazZGbERHelNZMWI3Q09RNTBUMDc3MzJMa2J2MWQ1ODRwS2JTblNfQzVXbm5zTlRNWUxxaGRiMWdMclY1VzJBdGJTSnJGTFI3RkRFT3JFeFBIbTAtMEM0NjAtRkVTTUNZQ2tZREsxZktXSlNud1FBUGhHUF9JYW50VXE2...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWc1aTVyN3NweE9OTXB0VEtoazZGbERHelNZMWI3Q09RNTBUMDc3MzJMa2J2MWQ1ODRwS2JTblNfQzVXbm5zTlRNWUxxaGRiMWdMclY1VzJBdGJTSnJGTFI3RkRFT3JFeFBIbTAtMEM0NjAtRkVTTUNZQ2tZREsxZktXSlNud1FBUGhHUF9JYW50VXE2ZHBjd0hPVkJIZjZKeTlTakpMRU5pc1QzUlNMc0dhQjE4SEJabzRZ?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmpOVW1KZ1JmUDg0eTJKWWNqQlAxRXRtMnVHUTZpYU94anRTeUlkYWZlckE1U1FreUZhaVRZU3BuQlZWMFY2ZUc4NjhIQU9LVjBXVGpnSHRCSW1tY0FuTXNPbUlIY0V5WE1DZzJPbXRmQTByZXdmYzJSUXRCWWR0THctVGl5bVRMZUdsbjFvSUIwNldJWEVR?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">World Reacts as Eisenkot Ousts Netanyahu as Israeli Prime Minister - politicstoday.org</span>
+                    <span class="lang-my" style="display:none;">World Reacts as Eisenkot Ousts Netanyahu as Israeli Prime Minister - politicstoday.org</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">World Reacts as Eisenkot Ousts Netanyahu as Israeli Prime Minister politicstoday.org</div>
+            <div class="summary lang-my" style="display:none;">World Reacts as Eisenkot Ousts Netanyahu as Israeli Prime Minister politicstoday.org</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmpOVW1KZ1JmUDg0eTJKWWNqQlAxRXRtMnVHUTZpYU94anRTeUlkYWZlckE1U1FreUZhaVRZU3BuQlZWMFY2ZUc4NjhIQU9LVjBXVGpnSHRCSW1tY0FuTXNPbUlIY0V5WE1DZzJPbXRmQTByZXdmYzJSUXRCWWR0THctVGl5bVRMZUdsbjFvSUIwNldJWEVR?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="World Politics">
             <div class="meta">
                 <span class="badge">World Politics</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGhqdFhuZVlQeHVhQU9UdS1wRElWYXZtVTg0SkJwYnBtcHFFekNYSE8zc0NSZU5aX3N4V3Q4ZU5pb2dXaEtoQlBNMXVoZzBOMy1TTmpteHJmVFlNMWR2ejhBbVZCUjRTOWlBeE5TMmlHMUdST21palVJeEFXdkU5cmZXcGdnb1E?oc=5" target="_blank" rel="noopener">Gadi Eisenkot wins confidence vote: How Israel finally ousted Bibi Netanyahu - Vox</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGhqdFhuZVlQeHVhQU9UdS1wRElWYXZtVTg0SkJwYnBtcHFFekNYSE8zc0NSZU5aX3N4V3Q4ZU5pb2dXaEtoQlBNMXVoZzBOMy1TTmpteHJmVFlNMWR2ejhBbVZCUjRTOWlBeE5TMmlHMUdST21palVJeEFXdkU5cmZXcGdnb1E?oc=5&quot; target=&quot;_b...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGhqdFhuZVlQeHVhQU9UdS1wRElWYXZtVTg0SkJwYnBtcHFFekNYSE8zc0NSZU5aX3N4V3Q4ZU5pb2dXaEtoQlBNMXVoZzBOMy1TTmpteHJmVFlNMWR2ejhBbVZCUjRTOWlBeE5TMmlHMUdST21palVJeEFXdkU5cmZXcGdnb1E?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGdLcjhJV1laUDVranZMaDNfLUc2bjBYQlFVTlA3YUtyc1Y3cUF3aTlobzl4VDhJbjlVbTFSM2k4cXVZNkVfQWs2bWRfc3FrMEhKV0s4eDhsRjVrQlFhVDV4Y08wenJ6bk51UkVUQTQ0bThGdXh2NWdWYUZuUVlFSlg4VExZUmljYzN6RVJ0NnNqMl9QR0ZZTWNBRUR6VXRBSTBTLXdQUGVpMkJISWNSUXlkMU91WThZWVg2SA?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Indonesia Politics - dailyrecordnews.com</span>
+                    <span class="lang-my" style="display:none;">Indonesia Politics - dailyrecordnews.com</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Indonesia Politics dailyrecordnews.com</div>
+            <div class="summary lang-my" style="display:none;">Indonesia Politics dailyrecordnews.com</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGdLcjhJV1laUDVranZMaDNfLUc2bjBYQlFVTlA3YUtyc1Y3cUF3aTlobzl4VDhJbjlVbTFSM2k4cXVZNkVfQWs2bWRfc3FrMEhKV0s4eDhsRjVrQlFhVDV4Y08wenJ6bk51UkVUQTQ0bThGdXh2NWdWYUZuUVlFSlg4VExZUmljYzN6RVJ0NnNqMl9QR0ZZTWNBRUR6VXRBSTBTLXdQUGVpMkJISWNSUXlkMU91WThZWVg2SA?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Wars &amp; Conflict">
             <div class="meta">
                 <span class="badge">Wars &amp; Conflict</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5" target="_blank" rel="noopener">Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict - Yahoo News New Zealand</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5&quot; target=&quot;_blank&quot;&gt;Ukraine-Ru...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict - Yahoo News New Zealand</span>
+                    <span class="lang-my" style="display:none;">Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict - Yahoo News New Zealand</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict Yahoo News New Zealand</div>
+            <div class="summary lang-my" style="display:none;">Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict Yahoo News New Zealand</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Wars &amp; Conflict">
             <div class="meta">
                 <span class="badge">Wars &amp; Conflict</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXdINWZYQ0FqWUxPZnM5bE4wNm9oRUQ3UnVjanA4NHQ2Z1dfWF80eXpmSGhsNTItWGhNZEVrSVdOSURFVmpyRWVNTm1iQWJXYkxOSmZEYU91bmNPR0FhYURSMFYxYWVMcTYtQ0FUbkhELTVEMlNtUUNSMS1NbVFITkdTWVBJRDhlTTdSUzVEcWZiYXlSb21OZ1czdUU0RTIxNWhiN0ZWUDNfM2ViNmd4U3BFTjk3bGJLOFBocQ?oc=5" target="_blank" rel="noopener">Sudan&#x27;s war for wealth: Gold, oil, chromium and the political economy of perpetual conflict - www.lvivherald.com</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXdINWZYQ0FqWUxPZnM5bE4wNm9oRUQ3UnVjanA4NHQ2Z1dfWF80eXpmSGhsNTItWGhNZEVrSVdOSURFVmpyRWVNTm1iQWJXYkxOSmZEYU91bmNPR0FhYURSMFYxYWVMcTYtQ0FUbkhELTVEMlNtUUNSMS1NbVFITkdTWVBJRDhlTTdSUzVEcWZiYXlS...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXdINWZYQ0FqWUxPZnM5bE4wNm9oRUQ3UnVjanA4NHQ2Z1dfWF80eXpmSGhsNTItWGhNZEVrSVdOSURFVmpyRWVNTm1iQWJXYkxOSmZEYU91bmNPR0FhYURSMFYxYWVMcTYtQ0FUbkhELTVEMlNtUUNSMS1NbVFITkdTWVBJRDhlTTdSUzVEcWZiYXlSb21OZ1czdUU0RTIxNWhiN0ZWUDNfM2ViNmd4U3BFTjk3bGJLOFBocQ?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXdINWZYQ0FqWUxPZnM5bE4wNm9oRUQ3UnVjanA4NHQ2Z1dfWF80eXpmSGhsNTItWGhNZEVrSVdOSURFVmpyRWVNTm1iQWJXYkxOSmZEYU91bmNPR0FhYURSMFYxYWVMcTYtQ0FUbkhELTVEMlNtUUNSMS1NbVFITkdTWVBJRDhlTTdSUzVEcWZiYXlSb21OZ1czdUU0RTIxNWhiN0ZWUDNfM2ViNmd4U3BFTjk3bGJLOFBocQ?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Sudan&#x27;s war for wealth: Gold, oil, chromium and the political economy of perpetual conflict - www.lvivherald.com</span>
+                    <span class="lang-my" style="display:none;">Sudan&#x27;s war for wealth: Gold, oil, chromium and the political economy of perpetual conflict - www.lvivherald.com</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Sudan&#x27;s war for wealth: Gold, oil, chromium and the political economy of perpetual conflict www.lvivherald.com</div>
+            <div class="summary lang-my" style="display:none;">Sudan&#x27;s war for wealth: Gold, oil, chromium and the political economy of perpetual conflict www.lvivherald.com</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXdINWZYQ0FqWUxPZnM5bE4wNm9oRUQ3UnVjanA4NHQ2Z1dfWF80eXpmSGhsNTItWGhNZEVrSVdOSURFVmpyRWVNTm1iQWJXYkxOSmZEYU91bmNPR0FhYURSMFYxYWVMcTYtQ0FUbkhELTVEMlNtUUNSMS1NbVFITkdTWVBJRDhlTTdSUzVEcWZiYXlSb21OZ1czdUU0RTIxNWhiN0ZWUDNfM2ViNmd4U3BFTjk3bGJLOFBocQ?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Myanmar">
             <div class="meta">
                 <span class="badge">Myanmar</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUdZd3pHSkQ0d1h0cTZHbGxBdkFlV0JvbFBocFVOUkpNRUpPSkdobW9XQm1LRkdtcFpfbFV1R0NWWEcxb29Fa3ZNSzJJZ09PdW5TWmJYR0FQMm5hQVk4bXI0d3lMSHRLQVF0LWNTU0E1WHRwckNNWHJnRE9GSVBpcEczQUZrelpqdkZWeUFvOFZRMlY4SGtZWHZzOGIwdmtaeENmWG9tVVhOWmVmVEhxZEh0WE5acW5ic0hKa2M2YXY?oc=5" target="_blank" rel="noopener">Rare earth mining and conflict undermine red panda conservation in Myanmar - Mongabay</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUdZd3pHSkQ0d1h0cTZHbGxBdkFlV0JvbFBocFVOUkpNRUpPSkdobW9XQm1LRkdtcFpfbFV1R0NWWEcxb29Fa3ZNSzJJZ09PdW5TWmJYR0FQMm5hQVk4bXI0d3lMSHRLQVF0LWNTU0E1WHRwckNNWHJnRE9GSVBpcEczQUZrelpqdkZWeUFvOFZRMlY4...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUdZd3pHSkQ0d1h0cTZHbGxBdkFlV0JvbFBocFVOUkpNRUpPSkdobW9XQm1LRkdtcFpfbFV1R0NWWEcxb29Fa3ZNSzJJZ09PdW5TWmJYR0FQMm5hQVk4bXI0d3lMSHRLQVF0LWNTU0E1WHRwckNNWHJnRE9GSVBpcEczQUZrelpqdkZWeUFvOFZRMlY4SGtZWHZzOGIwdmtaeENmWG9tVVhOWmVmVEhxZEh0WE5acW5ic0hKa2M2YXY?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUdZd3pHSkQ0d1h0cTZHbGxBdkFlV0JvbFBocFVOUkpNRUpPSkdobW9XQm1LRkdtcFpfbFV1R0NWWEcxb29Fa3ZNSzJJZ09PdW5TWmJYR0FQMm5hQVk4bXI0d3lMSHRLQVF0LWNTU0E1WHRwckNNWHJnRE9GSVBpcEczQUZrelpqdkZWeUFvOFZRMlY4SGtZWHZzOGIwdmtaeENmWG9tVVhOWmVmVEhxZEh0WE5acW5ic0hKa2M2YXY?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Rare earth mining and conflict undermine red panda conservation in Myanmar - Mongabay</span>
+                    <span class="lang-my" style="display:none;">Rare earth mining and conflict undermine red panda conservation in Myanmar - Mongabay</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Rare earth mining and conflict undermine red panda conservation in Myanmar Mongabay</div>
+            <div class="summary lang-my" style="display:none;">Rare earth mining and conflict undermine red panda conservation in Myanmar Mongabay</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUdZd3pHSkQ0d1h0cTZHbGxBdkFlV0JvbFBocFVOUkpNRUpPSkdobW9XQm1LRkdtcFpfbFV1R0NWWEcxb29Fa3ZNSzJJZ09PdW5TWmJYR0FQMm5hQVk4bXI0d3lMSHRLQVF0LWNTU0E1WHRwckNNWHJnRE9GSVBpcEczQUZrelpqdkZWeUFvOFZRMlY4SGtZWHZzOGIwdmtaeENmWG9tVVhOWmVmVEhxZEh0WE5acW5ic0hKa2M2YXY?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Myanmar">
             <div class="meta">
                 <span class="badge">Myanmar</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vTk9QNUlxRHlPTml4YlpKLWdnT1ZBMEJENTZvN0xSNy1vNVhzTUxBSndtb0x5bTZlY2FlYjQyWHVVWVpVMWQ2TW9pZG1EVk8wSEFhSEF2QQ?oc=5" target="_blank" rel="noopener">Myanmar: Families turn to opium cultivation as poverty and displacement deepen - UN News</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vTk9QNUlxRHlPTml4YlpKLWdnT1ZBMEJENTZvN0xSNy1vNVhzTUxBSndtb0x5bTZlY2FlYjQyWHVVWVpVMWQ2TW9pZG1EVk8wSEFhSEF2QQ?oc=5&quot; target=&quot;_blank&quot;&gt;Myanmar: Families turn to opium cultivation as poverty and ...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vTk9QNUlxRHlPTml4YlpKLWdnT1ZBMEJENTZvN0xSNy1vNVhzTUxBSndtb0x5bTZlY2FlYjQyWHVVWVpVMWQ2TW9pZG1EVk8wSEFhSEF2QQ?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQclVkTk1FQml1VGJTM2o2VjVpeVlScS04RF9ibGtyR1RyMU9MM1RHOUU5WTJJaUlndkRGN2ZzYXNUdmMzNzVONmowa0l4VTZSMXBINVhSVHlhbXFnbnAtcnVzZFVkN3RoSUVhenNFa3VIUWdOYmplczNvalYzVGc4dUgwM3QxTDdZMDdhMEp1OHBsQnRWUmdwOGoyRlVoYVE?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Doors Close on Myanmar After Genocide Ruling - Bloomberg.com</span>
+                    <span class="lang-my" style="display:none;">Doors Close on Myanmar After Genocide Ruling - Bloomberg.com</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Doors Close on Myanmar After Genocide Ruling Bloomberg.com</div>
+            <div class="summary lang-my" style="display:none;">Doors Close on Myanmar After Genocide Ruling Bloomberg.com</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQclVkTk1FQml1VGJTM2o2VjVpeVlScS04RF9ibGtyR1RyMU9MM1RHOUU5WTJJaUlndkRGN2ZzYXNUdmMzNzVONmowa0l4VTZSMXBINVhSVHlhbXFnbnAtcnVzZFVkN3RoSUVhenNFa3VIUWdOYmplczNvalYzVGc4dUgwM3QxTDdZMDdhMEp1OHBsQnRWUmdwOGoyRlVoYVE?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Asia">
             <div class="meta">
                 <span class="badge">Asia</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGxRckVqTEZ2dHBFOGhTQkc3SkpMUlczSFA5eldPREJINnlNeHFNNHJnd1M2N2NSdXBaTWgxbUtPWHZmNnFQTXRpMXJleXRRN3BPNUtZcjFndXRJMUxtUHgxaWhjaWVzZVprUTZlMlJmZjR2VHU2ZzZQZnJteE1RNi1XeGpXMWZqNUZZUmpDRGZ0Nm1TUVp4MHZxcEZ0dC1CRncycmdIdEIwdDRGM2djUkNEdzFDR0dtZXVLN0lNMEJXN0Q1OXJteGp2bw?oc=5" target="_blank" rel="noopener">Blue Owl drops sale of Stack&#x27;s Asia Pacific data centers, Bloomberg News reports - Reuters</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGxRckVqTEZ2dHBFOGhTQkc3SkpMUlczSFA5eldPREJINnlNeHFNNHJnd1M2N2NSdXBaTWgxbUtPWHZmNnFQTXRpMXJleXRRN3BPNUtZcjFndXRJMUxtUHgxaWhjaWVzZVprUTZlMlJmZjR2VHU2ZzZQZnJteE1RNi1XeGpXMWZqNUZZUmpDRGZ0Nm1T...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGxRckVqTEZ2dHBFOGhTQkc3SkpMUlczSFA5eldPREJINnlNeHFNNHJnd1M2N2NSdXBaTWgxbUtPWHZmNnFQTXRpMXJleXRRN3BPNUtZcjFndXRJMUxtUHgxaWhjaWVzZVprUTZlMlJmZjR2VHU2ZzZQZnJteE1RNi1XeGpXMWZqNUZZUmpDRGZ0Nm1TUVp4MHZxcEZ0dC1CRncycmdIdEIwdDRGM2djUkNEdzFDR0dtZXVLN0lNMEJXN0Q1OXJteGp2bw?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGxRckVqTEZ2dHBFOGhTQkc3SkpMUlczSFA5eldPREJINnlNeHFNNHJnd1M2N2NSdXBaTWgxbUtPWHZmNnFQTXRpMXJleXRRN3BPNUtZcjFndXRJMUxtUHgxaWhjaWVzZVprUTZlMlJmZjR2VHU2ZzZQZnJteE1RNi1XeGpXMWZqNUZZUmpDRGZ0Nm1TUVp4MHZxcEZ0dC1CRncycmdIdEIwdDRGM2djUkNEdzFDR0dtZXVLN0lNMEJXN0Q1OXJteGp2bw?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">Blue Owl drops sale of Stack&#x27;s Asia Pacific data centers, Bloomberg News reports - Reuters</span>
+                    <span class="lang-my" style="display:none;">Blue Owl drops sale of Stack&#x27;s Asia Pacific data centers, Bloomberg News reports - Reuters</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">Blue Owl drops sale of Stack&#x27;s Asia Pacific data centers, Bloomberg News reports Reuters</div>
+            <div class="summary lang-my" style="display:none;">Blue Owl drops sale of Stack&#x27;s Asia Pacific data centers, Bloomberg News reports Reuters</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGxRckVqTEZ2dHBFOGhTQkc3SkpMUlczSFA5eldPREJINnlNeHFNNHJnd1M2N2NSdXBaTWgxbUtPWHZmNnFQTXRpMXJleXRRN3BPNUtZcjFndXRJMUxtUHgxaWhjaWVzZVprUTZlMlJmZjR2VHU2ZzZQZnJteE1RNi1XeGpXMWZqNUZZUmpDRGZ0Nm1TUVp4MHZxcEZ0dC1CRncycmdIdEIwdDRGM2djUkNEdzFDR0dtZXVLN0lNMEJXN0Q1OXJteGp2bw?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         <article class="card" data-category="Asia">
             <div class="meta">
                 <span class="badge">Asia</span>
-                <span class="time">2026-12-11 12:06 PM</span>
+                <span class="time">2026-12-11 01:33 PM</span>
             </div>
-            <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWN5VnNJek94Nm1zc0ZBV0RPNWNYc1pFRGFxZWw3cVVlM0Rnal9QWTRXSVNqSXNEV2ZlNGZiNENSSi1EWmozWVk5YU1TRTBPcEhMTEp1M2NORE84VTFZUUZKRkc4VE9GaThwOHZ0TS02eUNqeUQzcXdvY2U2LUs4YkJUNzFsdDlWRFo2MXRIZGFOVlpoT2NTOHV5akxqVDBhRmZueHVScDVtVzc0LXc?oc=5" target="_blank" rel="noopener">‘Possible Love,’ ‘American Hagwon’ make former US President Obama’s 2026 favourites lists - Asia News Network</a></h2>
-            <div class="summary">&lt;a href=&quot;https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWN5VnNJek94Nm1zc0ZBV0RPNWNYc1pFRGFxZWw3cVVlM0Rnal9QWTRXSVNqSXNEV2ZlNGZiNENSSi1EWmozWVk5YU1TRTBPcEhMTEp1M2NORE84VTFZUUZKRkc4VE9GaThwOHZ0TS02eUNqeUQzcXdvY2U2LUs4YkJUNzFsdDlWRFo2MXRIZGFOVlpo...</div>
-            <a class="read-more" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWN5VnNJek94Nm1zc0ZBV0RPNWNYc1pFRGFxZWw3cVVlM0Rnal9QWTRXSVNqSXNEV2ZlNGZiNENSSi1EWmozWVk5YU1TRTBPcEhMTEp1M2NORE84VTFZUUZKRkc4VE9GaThwOHZ0TS02eUNqeUQzcXdvY2U2LUs4YkJUNzFsdDlWRFo2MXRIZGFOVlpoT2NTOHV5akxqVDBhRmZueHVScDVtVzc0LXc?oc=5" target="_blank" rel="noopener">Read full article →</a>
+            <h2>
+                <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNellRUGxFYWtzV1JRZHpDX0pySGNleGY4NjNLWm9JbVlyNERlU1Vib1E1S1Jpb2xDS3p2SWdlenBILW9RckVVSHgzNDhwdkZDYzk5ZTQxcU83cUk2ZFotTkVVeWN5dk85cHhUVVhzb2pNMjllb29iQ1c4QmRkdlV5dktESUxEeUJCa2d2dTVaS0NDeWVBTnBqTm5WV2VvdXkzU0FXSENXdWF6QnNQVUxvdw?oc=5" target="_blank" rel="noopener">
+                    <span class="lang-en">investingLive Asia-Pacific market news: Asia catches Wall Street&#x27;s perfect storm - investingLive</span>
+                    <span class="lang-my" style="display:none;">investingLive Asia-Pacific market news: Asia catches Wall Street&#x27;s perfect storm - investingLive</span>
+                </a>
+            </h2>
+            <div class="summary lang-en">investingLive Asia-Pacific market news: Asia catches Wall Street&#x27;s perfect storm investingLive</div>
+            <div class="summary lang-my" style="display:none;">investingLive Asia-Pacific market news: Asia catches Wall Street&#x27;s perfect storm investingLive</div>
+            <div class="card-footer">
+                <a class="original-btn" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNellRUGxFYWtzV1JRZHpDX0pySGNleGY4NjNLWm9JbVlyNERlU1Vib1E1S1Jpb2xDS3p2SWdlenBILW9RckVVSHgzNDhwdkZDYzk5ZTQxcU83cUk2ZFotTkVVeWN5dk85cHhUVVhzb2pNMjllb29iQ1c4QmRkdlV5dktESUxEeUJCa2d2dTVaS0NDeWVBTnBqTm5WV2VvdXkzU0FXSENXdWF6QnNQVUxvdw?oc=5" target="_blank" rel="noopener">Original News ↗</a>
+            </div>
         </article>
         
         </main>
@@ -283,6 +462,14 @@
                 card.style.display = (cat === 'ALL' || card.dataset.category === cat) ? 'block' : 'none';
             });
         }
+        function setLang(lang) {
+            localStorage.setItem('news_lang', lang);
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-my').classList.toggle('active', lang === 'my');
+            document.querySelectorAll('.lang-en').forEach(el => el.style.display = (lang === 'en') ? '' : 'none');
+            document.querySelectorAll('.lang-my').forEach(el => el.style.display = (lang === 'my') ? '' : 'none');
+        }
+        setLang(localStorage.getItem('news_lang') || 'en');
     </script>
 </body>
 </html>

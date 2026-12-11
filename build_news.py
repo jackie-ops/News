@@ -1,25 +1,33 @@
 import os
 import json
 import html
+import time
 from datetime import datetime, timezone, timedelta
 import feedparser
 import trafilatura
-from googlenewsdecoder import new_decoderv1
+from googlenewsdecoder import gnewsdecoder
 from google import genai
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 ai_client = genai.Client(api_key=GEMINI_API_KEY)
 
-# စောင့်ကြည့်လိုသော Google News RSS Link များ
+# စောင့်ကြည့်လိုသော ခေါင်းစဉ် ၉ ခု (Google News RSS URLs)
 GOOGLE_NEWS_FEEDS = [
-    ("Technology", "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"),
-    ("Cybersecurity", "https://news.google.com/rss/search?q=Cybersecurity&hl=en-US&gl=US&ceid=US:en"),
-    ("AI News", "https://news.google.com/rss/search?q=Artificial+Intelligence&hl=en-US&gl=US&ceid=US:en"),
+    ("Cybersecurity", "https://news.google.com/rss/search?q=cybersecurity+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("AI", "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+AI+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Cyber Attack", "https://news.google.com/rss/search?q=%22cyber+attack%22+OR+ransomware+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Data Breach", "https://news.google.com/rss/search?q=%22data+breach%22+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Crypto", "https://news.google.com/rss/search?q=cryptocurrency+OR+bitcoin+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("World Politics", "https://news.google.com/rss/search?q=international+politics+OR+geopolitics+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Wars & Conflict", "https://news.google.com/rss/search?q=war+OR+military+conflict+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Myanmar", "https://news.google.com/rss/search?q=Myanmar+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Asia", "https://news.google.com/rss/search?q=Asia+news+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 DATA_FILE = "news_data.json"
 HTML_FILE = "index.html"
-MAX_ARTICLES = 60  # Web page ပေါ်တွင် သိမ်းထားမည့် အများဆုံး သတင်းအရေအတွက်
+MAX_ARTICLES = 120
+ARTICLES_PER_FEED = 2  # တစ်ကြိမ် Run လျှင် ခေါင်းစဉ်တစ်ခုမှ ယူမည့် အရေအတွက်
 
 def load_articles():
     if os.path.exists(DATA_FILE):
@@ -33,7 +41,7 @@ def save_articles(articles):
 
 def decode_google_url(gnews_url):
     try:
-        decoded = new_decoderv1(gnews_url)
+        decoded = gnewsdecoder(gnews_url, interval=1)
         if decoded.get("status"):
             return decoded["decoded_url"]
     except Exception as e:
@@ -62,13 +70,18 @@ def summarize_article(real_url, title, desc):
         return desc[:250] + "..."
 
 def generate_html(articles, last_updated):
+    # GOOGLE_NEWS_FEEDS ထဲမှ Category ခလုတ်များကို အလိုအလျောက် တည်ဆောက်သည်
+    filter_buttons = '<button class="filter-btn active" onclick="filterNews(\'ALL\', this)">All</button>\n'
+    for category, _ in GOOGLE_NEWS_FEEDS:
+        safe_cat = html.escape(category)
+        filter_buttons += f'            <button class="filter-btn" onclick="filterNews(\'{safe_cat}\', this)">{safe_cat}</button>\n'
+
     cards_html = ""
     for item in articles:
         safe_title = html.escape(item["title"])
         safe_cat = html.escape(item["category"])
         safe_time = html.escape(item["added_at"])
         safe_url = html.escape(item["url"])
-        # Bullet points များကို HTML <br> ပြောင်းသည်
         safe_summary = html.escape(item["summary"]).replace("\n", "<br>")
 
         cards_html += f"""
@@ -88,7 +101,7 @@ def generate_html(articles, last_updated):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Daily News Digest</title>
+    <title>AI Global & Security News Digest</title>
     <style>
         :root {{
             --bg: #0f172a;
@@ -106,7 +119,7 @@ def generate_html(articles, last_updated):
             line-height: 1.6;
             padding: 20px;
         }}
-        .container {{ max-width: 820px; margin: 0 auto; }}
+        .container {{ max-width: 860px; margin: 0 auto; }}
         header {{
             display: flex;
             justify-content: space-between;
@@ -128,7 +141,9 @@ def generate_html(articles, last_updated):
             border-radius: 20px;
             cursor: pointer;
             font-size: 0.85rem;
+            transition: all 0.15s ease;
         }}
+        .filter-btn:hover {{ border-color: var(--accent); }}
         .filter-btn.active {{ background: var(--accent); color: #0f172a; font-weight: 600; border-color: var(--accent); }}
         .card {{
             background: var(--card);
@@ -158,14 +173,11 @@ def generate_html(articles, last_updated):
 <body>
     <div class="container">
         <header>
-            <h1>📰 AI News Digest</h1>
+            <h1>📰 Daily News Digest</h1>
             <span class="updated">Last updated: {last_updated} (MMT)</span>
         </header>
         <div class="filters">
-            <button class="filter-btn active" onclick="filterNews('ALL', this)">All</button>
-            <button class="filter-btn" onclick="filterNews('Technology', this)">Technology</button>
-            <button class="filter-btn" onclick="filterNews('Cybersecurity', this)">Cybersecurity</button>
-            <button class="filter-btn" onclick="filterNews('AI News', this)">AI News</button>
+            {filter_buttons}
         </div>
         <main id="news-list">
             {cards_html if cards_html else "<p>No news articles loaded yet.</p>"}
@@ -195,7 +207,7 @@ def main():
     new_items = []
     for category, feed_url in GOOGLE_NEWS_FEEDS:
         feed = feedparser.parse(feed_url)
-        for entry in feed.entries[:3]:
+        for entry in feed.entries[:ARTICLES_PER_FEED]:
             glink = entry.get("link")
             title = entry.get("title", "No Title")
             desc = entry.get("summary", "")
@@ -216,8 +228,9 @@ def main():
                 "added_at": now_str,
             })
             seen_glinks.add(glink)
+            # Gemini Free Tier rate limit မကျော်စေရန် စက္ကန့်အနည်းငယ်ခြားသည်
+            time.sleep(3)
 
-    # သတင်းအသစ်များကို အပေါ်ဆုံးမှ ထားမည်
     all_articles = new_items + articles
     save_articles(all_articles)
     generate_html(all_articles[:MAX_ARTICLES], now_str)

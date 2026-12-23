@@ -1,5 +1,101 @@
 [
   {
+    "glink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+    "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+    "title_my": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+    "category": "AI",
+    "summary": {
+      "en": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters",
+      "my": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kc210LWVVSXNlOEJfankxcnBKVDkzWXEzNDA0bWVRWFNyUUlFMWdWTmNEUTEzT0VNRW1qM1FHekp6TTNncjdTZlJzS2Nic2hibEl2NVdpTXdUZHNiT2JOb0pHQVNDMi1rTVdkMDlaRU9PeTI1TFBmRF9R?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kc210LWVVSXNlOEJfankxcnBKVDkzWXEzNDA0bWVRWFNyUUlFMWdWTmNEUTEzT0VNRW1qM1FHekp6TTNncjdTZlJzS2Nic2hibEl2NVdpTXdUZHNiT2JOb0pHQVNDMi1rTVdkMDlaRU9PeTI1TFBmRF9R?oc=5",
+    "title": "Roxane Gay Defends The Rumpus Against Accusations of A.I. - The New York Times",
+    "title_my": "Roxane Gay Defends The Rumpus Against Accusations of A.I. - The New York Times",
+    "category": "AI",
+    "summary": {
+      "en": "Roxane Gay Defends The Rumpus Against Accusations of A.I. The New York Times",
+      "my": "Roxane Gay Defends The Rumpus Against Accusations of A.I. The New York Times"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTNvWGpNM0ZxYTNMMGp2TVAwV0I4Vk5VaTUwQnEzbFZTLVlNamdRV21qZmt2WWlGYTU2UFMzS1E2a0Q2V0JManZvY0F5Si10RTF6c21LMi1UOU5hZzMtdF9CYkxLdFF3MnF6NUxOaXYxTlVRLU1NV1FkZ213TVN4ZllPNlBaaXg1bFpvaXJHdVE1aUUzVXdhbjRwSFBrWnRnbW1pUU9JZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTNvWGpNM0ZxYTNMMGp2TVAwV0I4Vk5VaTUwQnEzbFZTLVlNamdRV21qZmt2WWlGYTU2UFMzS1E2a0Q2V0JManZvY0F5Si10RTF6c21LMi1UOU5hZzMtdF9CYkxLdFF3MnF6NUxOaXYxTlVRLU1NV1FkZ213TVN4ZllPNlBaaXg1bFpvaXJHdVE1aUUzVXdhbjRwSFBrWnRnbW1pUU9JZw?oc=5",
+    "title": "Data stolen in ransomware cyberattack on Omaha and Douglas County - KMTV 3 News Now",
+    "title_my": "Data stolen in ransomware cyberattack on Omaha and Douglas County - KMTV 3 News Now",
+    "category": "Cyber Attack",
+    "summary": {
+      "en": "Data stolen in ransomware cyberattack on Omaha and Douglas County KMTV 3 News Now",
+      "my": "Data stolen in ransomware cyberattack on Omaha and Douglas County KMTV 3 News Now"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmRmWnNMdFJCUVMxNmt1LUNhVmQ2clB4LU9fZmxhTWI5OUZZZlRuVU5qYVFLNEdzdzhnaThPNnhKUnRmYllIUWR0WkMzdjdXZ2ZXWkttdTZQdGFyejZqLUZIOXJnUThtNmc3SHBZMmRTRUJpU2lxLTdseVd6VDZidjJ2bWZ3TWU5al83T0ZQMlNkZWxra1ZBaU5OazhsT2d3WGFFbW42WkcxZDhQR2Q2eTNIRGkzb3VaQWNzQWwxcw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmRmWnNMdFJCUVMxNmt1LUNhVmQ2clB4LU9fZmxhTWI5OUZZZlRuVU5qYVFLNEdzdzhnaThPNnhKUnRmYllIUWR0WkMzdjdXZ2ZXWkttdTZQdGFyejZqLUZIOXJnUThtNmc3SHBZMmRTRUJpU2lxLTdseVd6VDZidjJ2bWZ3TWU5al83T0ZQMlNkZWxra1ZBaU5OazhsT2d3WGFFbW42WkcxZDhQR2Q2eTNIRGkzb3VaQWNzQWwxcw?oc=5",
+    "title": "Lawsuits filed after CNY Fertility says data breach may put patients' information at risk - WSTM",
+    "title_my": "Lawsuits filed after CNY Fertility says data breach may put patients' information at risk - WSTM",
+    "category": "Data Breach",
+    "summary": {
+      "en": "Lawsuits filed after CNY Fertility says data breach may put patients' information at risk WSTM",
+      "my": "Lawsuits filed after CNY Fertility says data breach may put patients' information at risk WSTM"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
+    "title_my": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
+    "category": "Crypto",
+    "summary": {
+      "en": "Bitcoin rallies after Anthropic research appears to temper quantum jitters CNBC",
+      "my": "Bitcoin rallies after Anthropic research appears to temper quantum jitters CNBC"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWlKNmJVbHB4YjNlXy1YQUN2VlYxd0dhN2RlclNnb25vVFVlZ1VBS1d1cWZvaU1Zb2JpSE1pX2NKc2xfeXk4MmZfUlctb0REZVJpTFhuaXpvN3NfMW5UVjBkdDR5R3k1NUZYaG5tZzhxd0ZmVzFqa0NHZmFueC1nc3NURHdOdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWlKNmJVbHB4YjNlXy1YQUN2VlYxd0dhN2RlclNnb25vVFVlZ1VBS1d1cWZvaU1Zb2JpSE1pX2NKc2xfeXk4MmZfUlctb0REZVJpTFhuaXpvN3NfMW5UVjBkdDR5R3k1NUZYaG5tZzhxd0ZmVzFqa0NHZmFueC1nc3NURHdOdw?oc=5",
+    "title": "Cuba Next? Bernie Sanders Warns Trump Wants Another ‘Illegal War’ After Conflict With Iran - Benzinga",
+    "title_my": "Cuba Next? Bernie Sanders Warns Trump Wants Another ‘Illegal War’ After Conflict With Iran - Benzinga",
+    "category": "Wars & Conflict",
+    "summary": {
+      "en": "Cuba Next? Bernie Sanders Warns Trump Wants Another ‘Illegal War’ After Conflict With Iran Benzinga",
+      "my": "Cuba Next? Bernie Sanders Warns Trump Wants Another ‘Illegal War’ After Conflict With Iran Benzinga"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
+    "title": "Can the war in Sudan widen into a regional conflict? - Al Jazeera",
+    "title_my": "Can the war in Sudan widen into a regional conflict? - Al Jazeera",
+    "category": "Wars & Conflict",
+    "summary": {
+      "en": "Can the war in Sudan widen into a regional conflict? Al Jazeera",
+      "my": "Can the war in Sudan widen into a regional conflict? Al Jazeera"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
+    "glink": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+    "title": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs - Reuters",
+    "title_my": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs - Reuters",
+    "category": "Asia",
+    "summary": {
+      "en": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs Reuters",
+      "my": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs Reuters"
+    },
+    "added_at": "2026-12-23 10:25 AM"
+  },
+  {
     "glink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQzFJcmEtMzM5NDkybWFHTTNCSUYzSk05N0Fra3RqY1ZFSjFxd2VpX2pFYVA2eWJaTlQ3MGtGUkhteldrRGd3WmtoM3ZwTGh6VGJQY1QtS2J0Rm1OS0hfd19hU3FCS1pIcnJfUTJfOU5VTUNGX0dHYUhRU3JuckZPWUEtN2JYWU05YXdMR1E2cGs?oc=5",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQzFJcmEtMzM5NDkybWFHTTNCSUYzSk05N0Fra3RqY1ZFSjFxd2VpX2pFYVA2eWJaTlQ3MGtGUkhteldrRGd3WmtoM3ZwTGh6VGJQY1QtS2J0Rm1OS0hfd19hU3FCS1pIcnJfUTJfOU5VTUNGX0dHYUhRU3JuckZPWUEtN2JYWU05YXdMR1E2cGs?oc=5",
     "title": "Three paths to a cybersecurity degree from Miami University: Which one fits you best? - Miami University",
@@ -1342,101 +1438,5 @@
       "my": "Quest data breach may have exposed patient information for millions Hartford Courant"
     },
     "added_at": "2026-12-21 01:28 AM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTEZpTDBZQ2hpVTR3a2VnRmU3b2p6QVNPS3dUMUhncThMT3JZemFzWENya09ZaEhOWEZyQldUUFdmOWMyRkVrOWVnZGNibVZFM1ZyZUdzdFJSTWZic0ZOcHNyWTZwUDI5N1d1MXRKZ0hXcXVNRUdkblRRMEQ3Nm9rckcxM1htX09OQ0hacHNCZG1YNUl5WlAtMWpmbVBqQ3lmUnZyR2U5SWRCUzREVG1aRlRjRUdyRDZybXBSb3NOVTZrTEc5czlFdFY4dDhobE5taG9BUFQyLVpzOWptYU84cFJvUURhOVNRTkFjVkZtTFFtWHhXTm4yRg?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTEZpTDBZQ2hpVTR3a2VnRmU3b2p6QVNPS3dUMUhncThMT3JZemFzWENya09ZaEhOWEZyQldUUFdmOWMyRkVrOWVnZGNibVZFM1ZyZUdzdFJSTWZic0ZOcHNyWTZwUDI5N1d1MXRKZ0hXcXVNRUdkblRRMEQ3Nm9rckcxM1htX09OQ0hacHNCZG1YNUl5WlAtMWpmbVBqQ3lmUnZyR2U5SWRCUzREVG1aRlRjRUdyRDZybXBSb3NOVTZrTEc5czlFdFY4dDhobE5taG9BUFQyLVpzOWptYU84cFJvUURhOVNRTkFjVkZtTFFtWHhXTm4yRg?oc=5",
-    "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - 24/7 Wall St.",
-    "title_my": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - 24/7 Wall St.",
-    "category": "Crypto",
-    "summary": {
-      "en": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? 24/7 Wall St.",
-      "my": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? 24/7 Wall St."
-    },
-    "added_at": "2026-12-21 01:28 AM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85NVNiQm1kY0tBbUdtUWNjSVR2TEplSGFiNXdtNjVqQWhQbEx2SWFSWTdCYmZ3RUF3THpwQ0oxb1FOYVZDUkxVdVhlZjNpcG9mRHpBMFVCbG5VSmQzZU5XbWlab0oyRllHYWZqc05SZkJ0ZXA3UmYtelVEb3Y3UQ?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85NVNiQm1kY0tBbUdtUWNjSVR2TEplSGFiNXdtNjVqQWhQbEx2SWFSWTdCYmZ3RUF3THpwQ0oxb1FOYVZDUkxVdVhlZjNpcG9mRHpBMFVCbG5VSmQzZU5XbWlab0oyRllHYWZqc05SZkJ0ZXA3UmYtelVEb3Y3UQ?oc=5",
-    "title": "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
-    "title_my": "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
-    "category": "Crypto",
-    "summary": {
-      "en": "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze shattered.io",
-      "my": "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze shattered.io"
-    },
-    "added_at": "2026-12-21 01:28 AM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OLW1Cd0FwQ3drNFl5Zlo5MlBtQXBTYVlVSGZTTHZnZzNLXzFhRkJWcUlUbURrS2g3LWhKZlNoWGEwNEFIR0tZVW95NWlnTHl1R2R3T09YSDFMeDNyeHNOWUhBc01hR1d2SlFibUxfX0NWUQ?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OLW1Cd0FwQ3drNFl5Zlo5MlBtQXBTYVlVSGZTTHZnZzNLXzFhRkJWcUlUbURrS2g3LWhKZlNoWGEwNEFIR0tZVW95NWlnTHl1R2R3T09YSDFMeDNyeHNOWUhBc01hR1d2SlFibUxfX0NWUQ?oc=5",
-    "title": "MSC World Asia is like her sisters, with a few twists - Travel Weekly",
-    "title_my": "MSC World Asia is like her sisters, with a few twists - Travel Weekly",
-    "category": "Asia",
-    "summary": {
-      "en": "MSC World Asia is like her sisters, with a few twists Travel Weekly",
-      "my": "MSC World Asia is like her sisters, with a few twists Travel Weekly"
-    },
-    "added_at": "2026-12-21 01:28 AM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXRYZkhqR1FUMDN6ay1NS0NiOTZ1RlFQbXh6OGJnNDNZcGdGdWF4cjZLSnRaUEpHQV82ZmVySlBtellXWXpsem5Ydm84TDlrVjBXQlRzZmlhWTVwSm8zMlZpNS1Ob3JwNXNBOWRjZTI4QzEwQU9fZE9GdXJ2aV9tV2xKVUYzYlBWU2ZJNTJxTS1kam1xUkxSRtIBngFBVV95cUxQV1pJazNGcTZTZTZQSG1mYzV5WEpkOEE3VWJqTmNGREtpZFVBTjJNWnM5d0p0WUk4NmF1VDNPZnV3QnlZcDktd29CeUJvZWY0ZXZIbzVTN0ZUSzU1UjF2X3VuczQ5T3VhMmc0NHQ4UWZCQzdYdG1HUmFWN0xPQjNsejdENjhBWm51WG1QT1dTdDhUVS1tU0xsVUN1a2dZQQ?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXRYZkhqR1FUMDN6ay1NS0NiOTZ1RlFQbXh6OGJnNDNZcGdGdWF4cjZLSnRaUEpHQV82ZmVySlBtellXWXpsem5Ydm84TDlrVjBXQlRzZmlhWTVwSm8zMlZpNS1Ob3JwNXNBOWRjZTI4QzEwQU9fZE9GdXJ2aV9tV2xKVUYzYlBWU2ZJNTJxTS1kam1xUkxSRtIBngFBVV95cUxQV1pJazNGcTZTZTZQSG1mYzV5WEpkOEE3VWJqTmNGREtpZFVBTjJNWnM5d0p0WUk4NmF1VDNPZnV3QnlZcDktd29CeUJvZWY0ZXZIbzVTN0ZUSzU1UjF2X3VuczQ5T3VhMmc0NHQ4UWZCQzdYdG1HUmFWN0xPQjNsejdENjhBWm51WG1QT1dTdDhUVS1tU0xsVUN1a2dZQQ?oc=5",
-    "title": "Cyberattack hits Australia’s Home Affairs Department - Al Jazeera",
-    "title_my": "Cyberattack hits Australia’s Home Affairs Department - Al Jazeera",
-    "category": "Cybersecurity",
-    "summary": {
-      "en": "Cyberattack hits Australia’s Home Affairs Department Al Jazeera",
-      "my": "Cyberattack hits Australia’s Home Affairs Department Al Jazeera"
-    },
-    "added_at": "2026-12-20 09:26 PM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5",
-    "title": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech - CBS News",
-    "title_my": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech - CBS News",
-    "category": "AI",
-    "summary": {
-      "en": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech CBS News",
-      "my": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech CBS News"
-    },
-    "added_at": "2026-12-20 09:26 PM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1UzTVlvN3huOWJPZEpqLUdydFdSSm1QcW10ZGZEYmx6RmNUWmRrN1N4Q1paLW82eS1La1RvaUdWa0hvLVFjSUVWZVhydTAzT1NmemsxNXRpTHF2Z2xDWFNudV83V19sbjYzNTRPRUpTVFhtejU3RER4U3c5REJURGtTMXpkdDhJXzhOdjVvMG1KLWdHNHVrWmdRSldILUQyNngxWHpIUWo?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1UzTVlvN3huOWJPZEpqLUdydFdSSm1QcW10ZGZEYmx6RmNUWmRrN1N4Q1paLW82eS1La1RvaUdWa0hvLVFjSUVWZVhydTAzT1NmemsxNXRpTHF2Z2xDWFNudV83V19sbjYzNTRPRUpTVFhtejU3RER4U3c5REJURGtTMXpkdDhJXzhOdjVvMG1KLWdHNHVrWmdRSldILUQyNngxWHpIUWo?oc=5",
-    "title": "Opinion | The internet can’t survive on AI summaries alone - The Washington Post",
-    "title_my": "Opinion | The internet can’t survive on AI summaries alone - The Washington Post",
-    "category": "AI",
-    "summary": {
-      "en": "Opinion | The internet can’t survive on AI summaries alone The Washington Post",
-      "my": "Opinion | The internet can’t survive on AI summaries alone The Washington Post"
-    },
-    "added_at": "2026-12-20 09:26 PM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
-    "title": "Ransomware Victims List | RansomwareRadar - SOCRadar",
-    "title_my": "Ransomware Victims List | RansomwareRadar - SOCRadar",
-    "category": "Cyber Attack",
-    "summary": {
-      "en": "Ransomware Victims List | RansomwareRadar SOCRadar",
-      "my": "Ransomware Victims List | RansomwareRadar SOCRadar"
-    },
-    "added_at": "2026-12-20 09:26 PM"
-  },
-  {
-    "glink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMW8tbnlKXzVZMlVQdDU4dE9oTE9ZSHFycVA1NnBDU0t3N2x0NlZ2aFBHamxPYVBBVFZQck9DOVRhUzZOTU1UUXlNTzJJTUFUNmxQUTZQNk1XdE42alpZV2hjVEF1cmRlb3ljcEdQMjVKcUloYzMyV2RnT2RwbHFTYmRmOG9NLUt1Nk5sSFdVZXo0YlZm0gGaAUFVX3lxTE1weUVQY3BjN25YNi1odGZoM3NnRWwtSFN4VE91a1JwWUh6cThiZnFwMkt6YURqVGNvUV9JQV9iRU9zZUlaa1pmbERZYmNWb2VRN0M5S0xYMFNfRzJaRllMZmk3QlZBZFZzczFVdWE5UVRnQXdLT0w1SURxT1RtMWtJRkppZjhXR0VKQlU5V3ZEUW1kR1hEZVVSSkE?oc=5",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMW8tbnlKXzVZMlVQdDU4dE9oTE9ZSHFycVA1NnBDU0t3N2x0NlZ2aFBHamxPYVBBVFZQck9DOVRhUzZOTU1UUXlNTzJJTUFUNmxQUTZQNk1XdE42alpZV2hjVEF1cmRlb3ljcEdQMjVKcUloYzMyV2RnT2RwbHFTYmRmOG9NLUt1Nk5sSFdVZXo0YlZm0gGaAUFVX3lxTE1weUVQY3BjN25YNi1odGZoM3NnRWwtSFN4VE91a1JwWUh6cThiZnFwMkt6YURqVGNvUV9JQV9iRU9zZUlaa1pmbERZYmNWb2VRN0M5S0xYMFNfRzJaRllMZmk3QlZBZFZzczFVdWE5UVRnQXdLT0w1SURxT1RtMWtJRkppZjhXR0VKQlU5V3ZEUW1kR1hEZVVSSkE?oc=5",
-    "title": "Major energy company data breach exposes personal information - Fox News",
-    "title_my": "Major energy company data breach exposes personal information - Fox News",
-    "category": "Data Breach",
-    "summary": {
-      "en": "Major energy company data breach exposes personal information Fox News",
-      "my": "Major energy company data breach exposes personal information Fox News"
-    },
-    "added_at": "2026-12-20 09:26 PM"
   }
 ]
